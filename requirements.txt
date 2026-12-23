@@ -1,0 +1,9 @@
+numpy
+matplotlib
+scikit-fuzzy
+scipy
+networkx
+pandas
+seaborn
+scikit-learn
+jupyter

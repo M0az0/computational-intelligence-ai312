@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+figures/
+results.json
+/convergence_plot.png
+task*/convergence_plot.png
